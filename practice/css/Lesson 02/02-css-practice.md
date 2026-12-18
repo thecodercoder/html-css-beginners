@@ -2,7 +2,7 @@
 
 ## Problem 1:
 
-Create an HTML file called "01-css-practice.html" and add boilerplate HTML to it.
+Create an HTML file called "02-css-practice.html" and add boilerplate HTML to it.
 
 Create an h1-tag with some placeholder content and a paragraph with placeholder content.
 

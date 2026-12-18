@@ -1,0 +1,11 @@
+h1 {
+  color: purple;
+  color: #800080;
+  color: rgb(128 0 128);
+  color: hsl(300 100% 25%);
+}
+
+p {
+  background-color: lightgreen;
+  background-color: hsl(120 73% 75% / 0.6);
+}
